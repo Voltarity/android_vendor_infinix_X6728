@@ -300,6 +300,11 @@
     <EccEntry Ecc="1313" Category="0" Condition="10" Plmn="622 FFF" />
     <EccEntry Ecc="18" Category="0" Condition="10" Plmn="622 FFF" />
     <EccEntry Ecc="1010" Category="0" Condition="10" Plmn="622 FFF" />
+    <EccEntry Ecc="1320" Category="0" Condition="10" Plmn="622 FFF" />
+    <EccEntry Ecc="117" Category="0" Condition="10" Plmn="622 FFF" />
+    <EccEntry Ecc="116" Category="0" Condition="10" Plmn="622 FFF" />
+    <EccEntry Ecc="118" Category="0" Condition="10" Plmn="622 FFF" />
+    <EccEntry Ecc="1325" Category="0" Condition="10" Plmn="622 FFF" />
 
     <EccEntry Ecc="17" Category="0" Condition="10" Plmn="614 FFF" />
     <EccEntry Ecc="18" Category="0" Condition="10" Plmn="614 FFF" />
