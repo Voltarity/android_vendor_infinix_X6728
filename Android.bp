@@ -7792,7 +7792,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmnl.so",
             ],
             shared_libs: [
-                "libcutils",
                 "libc++",
                 "libc",
                 "libm",
