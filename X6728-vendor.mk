@@ -507,10 +507,12 @@ PRODUCT_PACKAGES += \
     libapu_mdw \
     libasd \
     libaudio_aidl_conversion_common_ndk_prebuilt \
+    libaudio_param_parser-vnd \
     libaudiocompensationfilterc \
     libaudiocustparam_vendor \
     libaudioloudc \
     libaudiopolicyconfigxml_mtk_vendor \
+    libaudioprimarydevicehalifclient \
     libaurisysdemo \
     libbessound_hd_mtk_vendor \
     libbluetooth_audio_session_aidl_mtk \
