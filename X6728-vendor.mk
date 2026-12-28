@@ -121,6 +121,8 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X6728/proprietary/vendor/etc/.tp/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/thermal.conf \
     vendor/infinix/X6728/proprietary/vendor/etc/.tp/thermal.off.conf:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/thermal.off.conf \
     vendor/infinix/X6728/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
+    vendor/infinix/X6728/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.json \
+    vendor/infinix/X6728/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.json \
     vendor/infinix/X6728/proprietary/vendor/etc/anc_siq/cache_hi5022q_17201981_back_g81:$(TARGET_COPY_OUT_VENDOR)/etc/anc_siq/cache_hi5022q_17201981_back_g81 \
     vendor/infinix/X6728/proprietary/vendor/etc/anc_siq/cache_ov50d40_17201988_back_g81:$(TARGET_COPY_OUT_VENDOR)/etc/anc_siq/cache_ov50d40_17201988_back_g81 \
     vendor/infinix/X6728/proprietary/vendor/etc/anc_siq/hc_opr_lite_cache_hi5022q_17201981_back_g81:$(TARGET_COPY_OUT_VENDOR)/etc/anc_siq/hc_opr_lite_cache_hi5022q_17201981_back_g81 \
